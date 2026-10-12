@@ -33,6 +33,7 @@ My research interests lie in 3D Computer Vision, with a particular focus on:
 
 <div class="news-panel" tabindex="0" aria-label="Recent news, scroll for more">
   <ul class="news-list">
+    <li>Oct. 2026: We released <a href="https://physicalvision.github.io/artisan/">Artisan</a>, a multi-agent pipeline and benchmark for physically grounded articulated 3D assets.</li>
     <li>Sep. 2026: <a href="#worldprism">WorldPrism</a> was accepted by NeurIPS 2026.</li>
     <li>Mar. 2026: <a href="https://jiah-cloud.github.io/Track4World.github.io/">Track4World</a> was accepted by ECCV 2026.</li>
     <li>Jun. 2026: <a href="https://wusar.github.io/projects/skeletongaussian/">SkeletonGaussian</a> was accepted by CVMJ.</li>
@@ -76,6 +77,27 @@ My research interests lie in 3D Computer Vision, with a particular focus on:
 </small>
 
 ### 3D/4D World Model
+
+<table id="artisan" style="border-collapse: collapse; border: none;">
+
+  <tr style="border: none;">
+    <td style="align-items:center; width: 25%; border: none;">
+      <img src="images/2026-arxiv-artisan.webp" alt="Artisan-generated articulated 3D assets in an office, a laboratory, and a kitchen" style="vertical-align:middle; width: 100%; object-fit: cover;"/>
+    </td>
+    <td style="align-items:center; border: none; padding-left: 20px;">
+      <a href="https://physicalvision.github.io/artisan/"><b>Towards Physically Grounded Articulated 3D Assets: A Multi-Agent Pipeline and Benchmark</b></a>
+      <br>Xudong Cai<sup>#†</sup>, <b>Ruijie Zhu<sup>†</sup></b>, Haoliang Shang<sup>†</sup>, Ruining Li<sup>†</sup>, Marc Pollefeys, Shangzhe Wu, Andrea Vedaldi, Chuanxia Zheng
+      <br><small># Project lead; † Core technical contribution.</small>
+      <br> <span class="venue-badge">arXiv 2026</span>
+      <br>
+      <a href="https://arxiv.org/abs/2610.13947">Paper</a>
+      <a href="https://physicalvision.github.io/artisan/">Project Page</a>
+      <a href="https://github.com/physicalvision/Artisan">Code</a>
+      <a href="https://huggingface.co/datasets/mastercai/Artisan-Benchmark">Benchmark</a>
+    </td>
+  </tr>
+
+</table>
 
 <table id="worldprism" style="border-collapse: collapse; border: none;">
 
