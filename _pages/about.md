@@ -34,7 +34,7 @@ My research interests lie in 3D Computer Vision, with a particular focus on:
 <div class="news-panel" tabindex="0" aria-label="Recent news, scroll for more">
   <ul class="news-list">
     <li>Oct. 2026: We released <a href="https://physicalvision.github.io/artisan/">Artisan</a>, a multi-agent pipeline and benchmark for physically grounded articulated 3D assets.</li>
-    <li>Sep. 2026: <a href="#worldprism">WorldPrism</a> was accepted by NeurIPS 2026.</li>
+    <li>Sep. 2026: <a href="https://liuhengyu321.github.io/WorldPrism.github.io/">WorldPrism</a> was accepted by NeurIPS 2026.</li>
     <li>Mar. 2026: <a href="https://jiah-cloud.github.io/Track4World.github.io/">Track4World</a> was accepted by ECCV 2026.</li>
     <li>Jun. 2026: <a href="https://wusar.github.io/projects/skeletongaussian/">SkeletonGaussian</a> was accepted by CVMJ.</li>
     <li>Apr. 2026: <a href="https://ruijiezhu94.github.io/MotionCrafter_Page">MotionCrafter</a> was selected as a CVPR 2026 Highlight🔥 paper.</li>
@@ -106,13 +106,14 @@ My research interests lie in 3D Computer Vision, with a particular focus on:
       <img src="images/2026-nips-worldprism.png" alt="WorldPrism overview" style="vertical-align:middle; width: 100%; object-fit: cover;"/>
     </td>
     <td style="align-items:center; border: none; padding-left: 20px;">
-      <a><b>WorldPrism: 3D Consistency for Video World Models via Bidirectional Cross-Space Verification</b></a>
-      <br><span>Hengyu Liu, Jiahao Lu, <b>Ruijie Zhu</b>, Sixiao Zheng, Yuan Liu, Wenbo Hu, Ying Shan</span>
+      <a href="https://liuhengyu321.github.io/WorldPrism.github.io/"><b>WorldPrism: 3D Consistency for Video World Models via Bidirectional Cross-Space Verification</b></a>
+      <br><span>Hengyu Liu*, Jiahao Lu*, <b>Ruijie Zhu</b>, Sixiao Zheng, Yuan Liu, Wenbo Hu<sup>†</sup>, Ying Shan</span>
+      <br><small>† Corresponding author.</small>
       <br> <span class="venue-badge">NeurIPS 2026</span>
       <br>
-      <!-- TODO: Add href attributes to the title and resource links when available; remove aria-disabled and title from the resource links. -->
-      <a aria-disabled="true" title="Coming soon">Paper</a>
-      <a aria-disabled="true" title="Coming soon">Project Page</a>
+      <a href="https://liuhengyu321.github.io/WorldPrism.github.io/assets/paper.pdf">Paper</a>
+      <a href="https://liuhengyu321.github.io/WorldPrism.github.io/">Project Page</a>
+      <!-- TODO: Add the Code href and remove aria-disabled and title when the code is released. -->
       <a aria-disabled="true" title="Coming soon">Code</a>
     </td>
   </tr>
