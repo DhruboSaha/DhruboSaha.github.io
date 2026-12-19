@@ -33,6 +33,7 @@ My research interests lie in 3D Computer Vision, with a particular focus on:
 
 <div class="news-panel" tabindex="0" aria-label="Recent news, scroll for more">
   <ul class="news-list">
+    <li><time datetime="2026-12-17">Dec. 2026</time>: <a href="https://physicalvision.github.io/artisan/">Artisan</a> was accepted by ICLR 2027.</li>
     <li>Oct. 2026: We released <a href="https://physicalvision.github.io/artisan/">Artisan</a>, a multi-agent pipeline and benchmark for physically grounded articulated 3D assets.</li>
     <li>Sep. 2026: <a href="https://liuhengyu321.github.io/WorldPrism.github.io/">WorldPrism</a> was accepted by NeurIPS 2026.</li>
     <li>Mar. 2026: <a href="https://jiah-cloud.github.io/Track4World.github.io/">Track4World</a> was accepted by ECCV 2026.</li>
@@ -88,7 +89,7 @@ My research interests lie in 3D Computer Vision, with a particular focus on:
       <a href="https://physicalvision.github.io/artisan/"><b>Towards Physically Grounded Articulated 3D Assets: A Multi-Agent Pipeline and Benchmark</b></a>
       <br>Xudong Cai<sup>#†</sup>, <b>Ruijie Zhu<sup>†</sup></b>, Haoliang Shang<sup>†</sup>, Ruining Li<sup>†</sup>, Marc Pollefeys, Shangzhe Wu, Andrea Vedaldi, Chuanxia Zheng
       <br><small># Project lead; † Core technical contribution.</small>
-      <br> <span class="venue-badge">arXiv 2026</span>
+      <br> <span class="venue-badge">ICLR 2027</span>
       <br>
       <a href="https://arxiv.org/abs/2610.13947">Paper</a>
       <a href="https://physicalvision.github.io/artisan/">Project Page</a>
