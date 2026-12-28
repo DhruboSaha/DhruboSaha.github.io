@@ -11,19 +11,9 @@ redirect_from:
 ---
 
 ## Biography
-I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at Physical Vision Group, College of Computing and Data Science (CCDS), Nanyang Technological University (NTU), Singapore. Before that, I was fortunate to conduct independent Master's research at the Georgia Institute of Technology. 
-
-I obtained my Master’s degree in Computer Science from the Georgia Institute of Technology in 2026. Prior to that, I received my B.Eng. degree in Aerospace Engineering from Nanyang Technological University (NTU) in 2024.
-
-My research focuses on computer vision, particularly world models and 4D generative AI.
+I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physical Vision Group at Nanyang Technological University (NTU), Singapore. I obtained my Master’s degree in Computer Science from the Georgia Institute of Technology in 2026, where I also conducted independent research. Prior to that, I received my B.Eng. degree in Aerospace Engineering from Nanyang Technological University (NTU) in 2024. My research focuses on computer vision, particularly world models and 4D generative AI.
 
 
-
-## Research Interests
-
-* **Data-Efficient Machine Learning:** Reducing the amount of data required to train ML models.
-* **Interpretable Machine Learning:** Understanding how trained models reason and deriving insights into the modelled system.
-* **Scientific Machine Learning:** Using physics principles to make ML models predict scientific phenomena accurately.
 
 ## Education
 
