@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Dhrubo Saha"
   avatar           : "dhrubo-profile.jpeg"
-  bio              : "Algorithms & Artificial Intelligence Researcher"
-  location         : "United States"
-  employer         : "Georgia Institute of Technology"
+  bio              : "Artificial Intelligence Researcher"
+  location         : "Singapore"
+  employer         : "Nanyang Technological University"
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?user=-HPIIM8AAAAJ&hl=en"
-  email            : "dsaha36@gatech.edu"
+  email            : "saha0007@e.ntu.edu.sg"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
