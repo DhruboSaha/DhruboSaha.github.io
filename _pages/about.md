@@ -17,6 +17,20 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
 
 ## Education
 
+### Present
+
+<table id="education-phd" style="border-collapse: collapse; border: none;">
+  <tr style="border: none;">
+    <td style="align-items:center; width: 25%; border: none;">
+      <a href="https://www.ntu.edu.sg/"><img src="/images/ntu-logo.webp" alt="Nanyang Technological University logo" style="vertical-align:middle; width: 100%; object-fit: contain;"/></a>
+    </td>
+    <td style="border: none; padding-left: 20px;">
+      Doctor of Philosophy (PhD)
+      <br>Singapore
+    </td>
+  </tr>
+</table>
+
 ### 2026
 
 <table id="education-gatech" style="border-collapse: collapse; border: none;">
@@ -25,10 +39,9 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
       <a href="https://www.gatech.edu/"><img src="/images/gatech-logo.png" alt="Georgia Institute of Technology logo" style="vertical-align:middle; width: 100%; object-fit: contain;"/></a>
     </td>
     <td style="border: none; padding-left: 20px;">
-      <a href="https://www.gatech.edu/"><b>Georgia Institute of Technology</b></a>
-      <br>Master of Science in Computer Science
+      Master of Science in Computer Science
       <br>United States
-      <br><span class="venue-badge">GPA: 4.00/4.00</span>
+      <br><span class="venue-badge">4D generative AI research</span>
     </td>
   </tr>
 </table>
@@ -41,8 +54,7 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
       <a href="https://www.ntu.edu.sg/"><img src="/images/ntu-logo.webp" alt="Nanyang Technological University logo" style="vertical-align:middle; width: 100%; object-fit: contain;"/></a>
     </td>
     <td style="border: none; padding-left: 20px;">
-      <a href="https://www.ntu.edu.sg/"><b>Nanyang Technological University</b></a>
-      <br>Bachelor of Engineering in Aerospace Engineering
+      Bachelor of Engineering in Aerospace Engineering
       <br>Singapore
       <br><span class="venue-badge">Summa Cum Laude / First Class Honours</span>
     </td>
