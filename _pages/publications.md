@@ -12,7 +12,9 @@ classes:
 <table id="physcast" style="border-collapse: collapse; border: none;">
   <tr style="border: none;">
     <td style="align-items:center; width: 25%; border: none;">
-      <img src="/images/physcast.webp" alt="PhysCast neural rigid-body simulation" style="vertical-align:middle; width: 100%; object-fit: cover;"/>
+      <div style="position: relative; overflow: hidden; aspect-ratio: 4 / 3; border-radius: 5px;">
+        <img src="/images/physcast.webp" alt="Close-up of the objects in a PhysCast neural rigid-body simulation" style="position: absolute; width: 260%; max-width: none; height: auto; left: 50%; top: 50%; transform: translate(-44%, -50%); border: none;"/>
+      </div>
     </td>
     <td style="align-items:center; border: none; padding-left: 20px;">
       <a href="https://physicalvision.github.io/physcast/"><b>PhysCast: Accurate and Efficient Neural Simulation for Rigid Bodies</b></a>
