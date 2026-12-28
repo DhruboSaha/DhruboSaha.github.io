@@ -9,11 +9,11 @@
 locale                   : "en-US"
 title                    : "Homepage"
 title_separator          : "-"
-name                     : &name "Ruijie Zhu"
-description              : &description "Master at USTC"
-url                      : https://ruijiezhu94.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : "/ruijiezhu" # the subpath of your site, e.g. "/blog"
-repository               : "ruijiezhu/ruijiezhu94.github.io"
+name                     : &name "Dhrubo Saha"
+description              : &description "Algorithms & Artificial Intelligence Researcher"
+url                      : https://dhrubosaha.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+baseurl                  : "" # the subpath of your site, e.g. "/blog"
+repository               : "DhruboSaha/DhruboSaha.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -73,21 +73,21 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               : false # false (default), "google", "google-universal", "custom"
   google:
     tracking_id          :
 
 
 # Site Author
 author:
-  name             : "Ruijie Zhu"
-  avatar           : "profile.png"
-  bio              : "Is 3DV Still Promising? :)"
-  location         : "Singapore"
-  employer         : "NTU"
+  name             : "Dhrubo Saha"
+  avatar           : "dhrubo-profile.jpeg"
+  bio              : "Algorithms & Artificial Intelligence Researcher"
+  location         : "United States"
+  employer         : "Georgia Institute of Technology"
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  googlescholar    : "https://scholar.google.com/citations?user=6uuAEdkAAAAJ&hl=en"
-  email            : "RUIJIE008@e.ntu.edu.sg"
+  googlescholar    : "https://scholar.google.com/citations?user=-HPIIM8AAAAJ&hl=en"
+  email            : "dsaha36@gatech.edu"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -96,20 +96,20 @@ author:
   flickr           :
   facebook         : 
   foursquare       :
-  github           : "RuijieZhu94"
+  github           : "DhruboSaha"
   google_plus      :
   keybase          :
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : "ruijie-zhu-2969332a2"
-  orcid            : "https://orcid.org/0000-0001-6092-0712"
+  linkedin         : "dhrubo-saha-4954a8210"
+  orcid            : "https://orcid.org/0009-0008-2914-4071"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "zhruji101109"
+  twitter          : 
   vine             :
   weibo            :
   xing             :

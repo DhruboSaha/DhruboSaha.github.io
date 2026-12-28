@@ -1,27 +1,11 @@
-# main links links
 main:
   - title: "Biography"
     url: /#biography
-
-  - title: "Recent News"
-    url: /#recent-news
-
-  - title: "Experiences"
-    url: /#experiences
-
+  - title: "Research Interests"
+    url: /#research-interests
+  - title: "Education"
+    url: /#education
   - title: "Publications"
     url: /#publications
-
-  - title: "Talks"
-    url: /#talks
-
   - title: "Awards"
-    url: /#awards    
-  
-  - title: "Academic Services"
-    url: /#academic-services
-
-  - title: "Posts"
-    url: /#posts
-    
-
+    url: /#awards
