@@ -11,15 +11,13 @@ redirect_from:
 ---
 
 ## Biography
+I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at Physical Vision Group, College of Computing and Data Science (CCDS), Nanyang Technological University (NTU), Singapore. Before that, I was fortunate to conduct independent Master's research at the Georgia Institute of Technology. 
 
-My research focuses on developing algorithms and frameworks that make machine learning more efficient. So far, I have developed a novel algorithm for the efficient generation of high quality and diverse synthetic material data for training machine learning models. I have also created a more data efficient and interpretable scientific machine learning method for the multimodal prediction of material behavior. My aim is to continue leading technical breakthroughs that will make machine learning more efficient, interpretable and practical so that it can be more easily and widely applicable for a variety of tasks.
+I obtained my Master’s degree in Computer Science from the Georgia Institute of Technology in 2026. Prior to that, I received my B.Eng. degree in Aerospace Engineering from Nanyang Technological University (NTU) in 2024.
 
-<details class="collaboration-note">
-  <summary><i class="fas fa-fw fa-comments" aria-hidden="true"></i> If you want to work with me&hellip;</summary>
-  <div class="collaboration-note__content">
-    <p>For research inquiries and collaboration, please reach out via <a href="mailto:dsaha36@gatech.edu">dsaha36@gatech.edu</a>.</p>
-  </div>
-</details>
+My research focuses on computer vision, particularly world models and 4D generative AI.
+
+
 
 ## Research Interests
 
