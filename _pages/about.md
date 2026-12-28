@@ -67,7 +67,6 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
 
 ## Publications
 
-<small>Full list available on <a href="https://scholar.google.com/citations?user=-HPIIM8AAAAJ&hl=en">Google Scholar</a>.</small>
 
 ### 2027
 
