@@ -139,9 +139,4 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
   </tr>
 </table>
 
-## Awards
 
-* Dean's List Year 3 (Best Student in Cohort)
-* Dean's List Year 4 (Best Student in Cohort)
-* Global Undergraduate Award Finalist
-* Nanyang President Research Scholar
