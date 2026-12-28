@@ -17,29 +17,34 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
 
 ## Education
 
+### 2025 – Present
+
 <table id="education-gatech" style="border-collapse: collapse; border: none;">
   <tr style="border: none;">
-    <td style="border: none;">
-      <b>2025 – Present</b><br>United States
+    <td style="align-items:center; width: 25%; border: none;">
+      <a href="https://www.gatech.edu/"><img src="/images/gatech-logo.png" alt="Georgia Institute of Technology logo" style="vertical-align:middle; width: 100%; object-fit: contain;"/></a>
     </td>
     <td style="border: none; padding-left: 20px;">
-      <b>Georgia Institute of Technology</b>
+      <a href="https://www.gatech.edu/"><b>Georgia Institute of Technology</b></a>
       <br>Master of Science in Computer Science
+      <br>United States
       <br><span class="venue-badge">GPA: 4.00/4.00</span>
     </td>
   </tr>
 </table>
 
+### 2024
+
 <table id="education-ntu" style="border-collapse: collapse; border: none;">
   <tr style="border: none;">
-    <td style="border: none;">
-      <b>2024</b><br>Singapore
+    <td style="align-items:center; width: 25%; border: none;">
+      <a href="https://www.ntu.edu.sg/"><img src="/images/ntu-logo.webp" alt="Nanyang Technological University logo" style="vertical-align:middle; width: 100%; object-fit: contain;"/></a>
     </td>
     <td style="border: none; padding-left: 20px;">
-      <b>Nanyang Technological University</b>
+      <a href="https://www.ntu.edu.sg/"><b>Nanyang Technological University</b></a>
       <br>Bachelor of Engineering in Aerospace Engineering
+      <br>Singapore
       <br><span class="venue-badge">Summa Cum Laude / First Class Honours</span>
-      <br><small><b>Thesis:</b> Efficient algorithms and AI paradigms for multimodal deep learning in composites.</small>
     </td>
   </tr>
 </table>
@@ -105,5 +110,5 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
 
 * Dean's List Year 3 (Best Student in Cohort)
 * Dean's List Year 4 (Best Student in Cohort)
-* Global Undergraduate Award Finalist (Top 13 undergraduate theses in the world)
+* Global Undergraduate Award Finalist
 * Nanyang President Research Scholar
