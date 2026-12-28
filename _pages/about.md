@@ -78,7 +78,7 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
     <td style="align-items:center; border: none; padding-left: 20px;">
       <a href="https://arxiv.org/abs/2601.15212"><b>ZENITH: An Algorithm for Automated Learning Rate Adaptation</b></a>
       <br><b>Dhrubo Saha</b>
-      <br> <span class="venue-badge">AAAI 2027</span>
+      <br> <span class="venue-badge">AAAI 2027</span> <span class="venue-badge">Acceptance rate: 13%</span>
       <br>
       <a href="https://arxiv.org/abs/2601.15212">Paper</a>
       <a href="https://dhrubosaha.github.io/ZENITH/">Project Page</a>
@@ -97,7 +97,7 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
     <td style="align-items:center; border: none; padding-left: 20px;">
       <a href="https://doi.org/10.1016/j.compositesa.2025.109112"><b>Efficient mesh assisted placement algorithm for generation of random microstructures with custom inclusion shapes up to extremely high volume fractions</b></a>
       <br><b>Dhrubo Saha</b>, Li Sun, Chang Quan Lai
-      <br> <span class="venue-badge">Composites Part A, 2025</span>
+      <br> <span class="venue-badge">Composites Part A, 2025</span> <span class="venue-badge">Acceptance rate: 17%</span>
       <br>
       <a href="https://doi.org/10.1016/j.compositesa.2025.109112">Paper</a>
       <a href="https://github.com/DhruboSaha/MEAP-RVE-Microstructure-Generator">Code</a>
@@ -113,7 +113,7 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
     <td style="align-items:center; border: none; padding-left: 20px;">
       <a href="https://doi.org/10.1016/j.compositesa.2025.109179"><b>A science directed progressive neural network for multimodal prediction of elastoplastic behavior in composite materials</b></a>
       <br><b>Dhrubo Saha</b>, Li Sun, Chang Quan Lai
-      <br> <span class="venue-badge">Composites Part A, 2025</span>
+      <br> <span class="venue-badge">Composites Part A, 2025</span> <span class="venue-badge">Acceptance rate: 17%</span>
       <br>
       <a href="https://doi.org/10.1016/j.compositesa.2025.109179">Paper</a>
       <a href="https://github.com/DhruboSaha/Multimodal-Deep-Learning-for-Materials">Code</a>
