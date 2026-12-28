@@ -29,8 +29,32 @@ My research focuses on developing algorithms and frameworks that make machine le
 
 ## Education
 
-* **2025 – Present:** Master of Science in Computer Science, Georgia Institute of Technology, United States. GPA: 4.00/4.00.
-* **2024:** Bachelor of Engineering in Aerospace Engineering, Nanyang Technological University, Singapore. Summa Cum Laude / First Class Honours. Thesis: *Efficient algorithms and AI paradigms for multimodal deep learning in composites.*
+<table id="education-gatech" style="border-collapse: collapse; border: none;">
+  <tr style="border: none;">
+    <td style="border: none;">
+      <b>2025 – Present</b><br>United States
+    </td>
+    <td style="border: none; padding-left: 20px;">
+      <b>Georgia Institute of Technology</b>
+      <br>Master of Science in Computer Science
+      <br><span class="venue-badge">GPA: 4.00/4.00</span>
+    </td>
+  </tr>
+</table>
+
+<table id="education-ntu" style="border-collapse: collapse; border: none;">
+  <tr style="border: none;">
+    <td style="border: none;">
+      <b>2024</b><br>Singapore
+    </td>
+    <td style="border: none; padding-left: 20px;">
+      <b>Nanyang Technological University</b>
+      <br>Bachelor of Engineering in Aerospace Engineering
+      <br><span class="venue-badge">Summa Cum Laude / First Class Honours</span>
+      <br><small><b>Thesis:</b> Efficient algorithms and AI paradigms for multimodal deep learning in composites.</small>
+    </td>
+  </tr>
+</table>
 
 ## Publications
 
