@@ -5,8 +5,8 @@ permalink: /cv/
 author_profile: true
 ---
 
-* **Present:** Doctor of Philosophy (PhD), Nanyang Technological University, Singapore.
-* **2026:** Master of Science in Computer Science, Georgia Institute of Technology, United States. 4D generative AI research.
+* **Present:** Doctor of Philosophy (PhD), Nanyang Technological University, Singapore. 4D generative AI research.
+* **2026:** Master of Science in Computer Science, Georgia Institute of Technology, United States. GPA: 4.00/4.00.
 * **2024:** Bachelor of Engineering in Aerospace Engineering, Nanyang Technological University, Singapore. Summa Cum Laude / First Class Honours.
 
 
