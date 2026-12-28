@@ -1,9 +1,13 @@
-/* Open every navigable link in a new tab, as requested by the site owner. */
+/* Keep masthead navigation in-page; open other navigable links in new tabs. */
 (function () {
   "use strict";
   function prepare(anchor) {
     var href = anchor.getAttribute("href");
     if (!href || /^javascript:/i.test(href)) return false;
+    if (anchor.closest(".masthead")) {
+      anchor.removeAttribute("target");
+      return false;
+    }
     anchor.setAttribute("target", "_blank");
     var rel = (anchor.getAttribute("rel") || "").split(/\s+/).filter(Boolean);
     ["noopener", "noreferrer"].forEach(function (value) {
