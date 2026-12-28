@@ -26,9 +26,9 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
     </td>
     <td style="border: none; padding-left: 20px;">
       <a href="https://www.ntu.edu.sg/"><b>Nanyang Technological University</b></a>
-      <br>Doctor of Philosophy (PhD)
+      <br>Doctor of Philosophy in Computer Science
       <br>Singapore
-      <br><span class="venue-badge">4D generative AI research</span>
+      <br><span class="venue-badge">4D Generative AI Research</span>
     </td>
   </tr>
 </table>
@@ -60,7 +60,7 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
       <a href="https://www.ntu.edu.sg/"><b>Nanyang Technological University</b></a>
       <br>Bachelor of Engineering in Aerospace Engineering
       <br>Singapore
-      <br><span class="venue-badge">Summa Cum Laude / First Class Honours</span>
+      <br><span class="venue-badge">Honors (Highest Distinction)</span>
     </td>
   </tr>
 </table>
