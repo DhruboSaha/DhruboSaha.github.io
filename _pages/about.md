@@ -22,10 +22,11 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
 <table id="education-phd" style="border-collapse: collapse; border: none;">
   <tr style="border: none;">
     <td style="align-items:center; width: 25%; border: none;">
-      <a href="https://www.ntu.edu.sg/"><img src="/images/ntu-logo.webp" alt="Nanyang Technological University logo" style="vertical-align:middle; width: 100%; object-fit: contain;"/></a>
+      <a href="https://www.ntu.edu.sg/"><img src="/images/ntu-crest.svg" alt="Nanyang Technological University logo" style="vertical-align:middle; width: 100%; height: 100px; object-fit: contain;"/></a>
     </td>
     <td style="border: none; padding-left: 20px;">
-      Doctor of Philosophy (PhD)
+      <a href="https://www.ntu.edu.sg/"><b>Nanyang Technological University</b></a>
+      <br>Doctor of Philosophy (PhD)
       <br>Singapore
     </td>
   </tr>
@@ -36,10 +37,11 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
 <table id="education-gatech" style="border-collapse: collapse; border: none;">
   <tr style="border: none;">
     <td style="align-items:center; width: 25%; border: none;">
-      <a href="https://www.gatech.edu/"><img src="/images/gatech-logo.png" alt="Georgia Institute of Technology logo" style="vertical-align:middle; width: 100%; object-fit: contain;"/></a>
+      <a href="https://www.gatech.edu/"><img src="/images/gt-symbol.svg" alt="Georgia Institute of Technology logo" style="vertical-align:middle; width: 100%; height: 100px; object-fit: contain;"/></a>
     </td>
     <td style="border: none; padding-left: 20px;">
-      Master of Science in Computer Science
+      <a href="https://www.gatech.edu/"><b>Georgia Institute of Technology</b></a>
+      <br>Master of Science in Computer Science
       <br>United States
       <br><span class="venue-badge">4D generative AI research</span>
     </td>
@@ -51,10 +53,11 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
 <table id="education-ntu" style="border-collapse: collapse; border: none;">
   <tr style="border: none;">
     <td style="align-items:center; width: 25%; border: none;">
-      <a href="https://www.ntu.edu.sg/"><img src="/images/ntu-logo.webp" alt="Nanyang Technological University logo" style="vertical-align:middle; width: 100%; object-fit: contain;"/></a>
+      <a href="https://www.ntu.edu.sg/"><img src="/images/ntu-crest.svg" alt="Nanyang Technological University logo" style="vertical-align:middle; width: 100%; height: 100px; object-fit: contain;"/></a>
     </td>
     <td style="border: none; padding-left: 20px;">
-      Bachelor of Engineering in Aerospace Engineering
+      <a href="https://www.ntu.edu.sg/"><b>Nanyang Technological University</b></a>
+      <br>Bachelor of Engineering in Aerospace Engineering
       <br>Singapore
       <br><span class="venue-badge">Summa Cum Laude / First Class Honours</span>
     </td>
@@ -65,7 +68,7 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
 
 <small>Full list available on <a href="https://scholar.google.com/citations?user=-HPIIM8AAAAJ&hl=en">Google Scholar</a>.</small>
 
-### Machine Learning & Optimization
+### 2027
 
 <table id="zenith" style="border-collapse: collapse; border: none;">
   <tr style="border: none;">
@@ -84,7 +87,7 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
   </tr>
 </table>
 
-### Scientific Machine Learning & Materials
+### 2025
 
 <table id="meap" style="border-collapse: collapse; border: none;">
   <tr style="border: none;">
