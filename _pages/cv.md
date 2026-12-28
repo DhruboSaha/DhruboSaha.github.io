@@ -5,7 +5,7 @@ permalink: /cv/
 author_profile: true
 ---
 
-* **2025 – Present:** Master of Science in Computer Science, Georgia Institute of Technology, United States. GPA: 4.00/4.00.
+* **2026:** Master of Science in Computer Science, Georgia Institute of Technology, United States. GPA: 4.00/4.00.
 * **2024:** Bachelor of Engineering in Aerospace Engineering, Nanyang Technological University, Singapore. Summa Cum Laude / First Class Honours.
 
 

@@ -22,6 +22,6 @@ GitHub Pages publishes from the `main` branch at the repository root. This repos
 
 ## Education assets and link behavior
 
-The Georgia Tech logo is the primary logo from the [official brand guide](https://brand.gatech.edu/our-look/logos), downloaded without modification. The NTU logo is retained from the original template asset. University years are category headings above the education cards; no graduation date is invented for the ongoing degree.
+The Georgia Tech logo is the primary logo from the [official brand guide](https://brand.gatech.edu/our-look/logos), downloaded without modification. The NTU logo is retained from the original template asset. University graduation years are category headings above the education cards. The 2026 master’s graduation year follows the author’s updated biography.
 
 `assets/js/new-tab-links.js` is an additional owner-requested behavior: all navigable links open in new tabs, bypassing the original template’s same-tab smooth-scroll and image-popup handlers. The original theme CSS, Sass, layouts, and original JavaScript files remain unchanged.

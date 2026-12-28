@@ -17,7 +17,7 @@ I am a first-year Ph.D. student supervised by Prof. Chuanxia Zheng at the Physic
 
 ## Education
 
-### 2025 – Present
+### 2026
 
 <table id="education-gatech" style="border-collapse: collapse; border: none;">
   <tr style="border: none;">
